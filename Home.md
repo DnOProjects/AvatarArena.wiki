@@ -9,6 +9,6 @@ Fire
 
 ## Move Types
 
-Utility  
+
 Attack  
 Power  
