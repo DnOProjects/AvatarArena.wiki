@@ -1,21 +1,11 @@
 ### Welcome to the **Avatar Arena** wiki!
 
-## Characters
-1. Gyatso
-2. Katara
-Gyatso
-Katara
-Toph
-Iroh
-Sokka
+## Elements![](https://ih0.redbubble.net/image.40689745.1725/mp,550x550,matte,ffffff,t.3.jpg)
 
-## Moves
-Utilities
-Attacks
-Powers
-
-## Elements
 Air
+
 Water
+
 Earth
+
 Fire
