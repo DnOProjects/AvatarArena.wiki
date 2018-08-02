@@ -1,17 +1,17 @@
 **Utility moves are generally cheap, versatile moves**   
 They can provide mobility, shelter you or perform some other useful function.
-# Air
+## Air
 Blow   
 Shift
-# Water
+## Water
 Freeze  
 Heal  
 Aurora Borealis  
-# Earth
+## Earth
 Wall  
 Earth Wave  
-# Fire
+## Fire
 Redirect  
-# Other  
+## Other  
 Shield  
 Sword Block  
