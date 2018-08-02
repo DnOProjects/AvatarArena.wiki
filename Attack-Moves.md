@@ -1,15 +1,15 @@
 **Attack Moves are usually of a medium chi cost and are your main offensive option in a fight**  
 It is this move that your opponent will have to dodge most frequently
-# Air
+## Air
 Gust
-# Water
+## Water
 Spurt
-# Earth
+## Earth
 Boulder
 Spike
-# Fire
+## Fire
 Blast  
 Sear  
-# Other
+## Other
 Arrow  
 Boomerang  
