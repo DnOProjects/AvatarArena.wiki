@@ -1,4 +1,4 @@
-**Air is the elemental opposite to fire**
+**Water is the elemental opposite to fire**
 # Water Moves
 ## Utility
 Freeze  
