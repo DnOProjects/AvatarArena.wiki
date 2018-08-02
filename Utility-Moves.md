@@ -11,3 +11,8 @@ Heal
 Aurora Borealis  
 
 # Earth
+Wall  
+Earth Wave  
+
+# Fire
+Redirect  
