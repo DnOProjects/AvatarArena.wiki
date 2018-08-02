@@ -10,5 +10,5 @@ Fire
 ## Move Types
 
 [Utility](https://github.com/DnOProjects/AvatarArena/wiki/Utility-Moves)  
-Attack    
-Power  
+[Attack](https://github.com/DnOProjects/AvatarArena/wiki/Attack-Moves)  
+[Power](https://github.com/DnOProjects/AvatarArena/wiki/Power-Moves)  
