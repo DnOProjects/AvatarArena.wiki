@@ -1,11 +1,14 @@
-### Welcome to the **Avatar Arena** wiki!
+### Welcome to the **Avatar Arena** wiki!   
 
-## Elements![](https://ih0.redbubble.net/image.40689745.1725/mp,550x550,matte,ffffff,t.3.jpg)
+## Elements
 
-Air
+Air  
+Water  
+Earth  
+Fire  
 
-Water
+## Move Types
 
-Earth
-
-Fire
+Utility  
+Attack  
+Power  
