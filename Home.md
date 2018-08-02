@@ -2,6 +2,8 @@
 
 ## Characters
 Gyatso
+***
+
 Katara
 Toph
 Iroh
