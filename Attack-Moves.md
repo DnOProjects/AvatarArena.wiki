@@ -8,8 +8,8 @@ Spurt
 Boulder
 Spike
 # Fire
-Blast
-Sear
+Blast  
+Sear  
 # Other
-Arrow
-Boomerang
+Arrow  
+Boomerang  
