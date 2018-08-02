@@ -16,3 +16,7 @@ Earth Wave
 
 # Fire
 Redirect  
+
+# Other  
+Shield  
+Sword Block  
