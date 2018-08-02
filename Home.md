@@ -3,8 +3,8 @@
 ## Characters
 Gyatso
 ***
-
 Katara
+***
 Toph
 Iroh
 Sokka
