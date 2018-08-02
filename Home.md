@@ -2,10 +2,10 @@
 
 ## Elements
 
-Air  
-Water  
-Earth  
-Fire  
+[Air](https://github.com/DnOProjects/AvatarArena/wiki/Air)    
+[Water](https://github.com/DnOProjects/AvatarArena/wiki/Water)   
+[Earth](https://github.com/DnOProjects/AvatarArena/wiki/Earth)    
+[Fire](https://github.com/DnOProjects/AvatarArena/wiki/Fire)  
 
 ## Move Types
 
