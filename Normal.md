@@ -1,10 +1,10 @@
 **Anybody can do normal moves, but only Sokka can do warrior moves**
 # Normal Moves
 ## Utility
-Sheild  
+Shield  
 Sword Block-warrior  
 ## Attack
 Arrow  
-Boomerang-warrior    
+[Boomerang-warrior](https://github.com/DnOProjects/AvatarArena/wiki/Boomerang)    
 ## Power  
 Sword Flurry-warrior  
