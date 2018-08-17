@@ -12,4 +12,4 @@ Blast
 Sear  
 ## Other
 Arrow  
-Boomerang  
+[Boomerang](https://github.com/DnOProjects/AvatarArena/wiki/Boomerang)  
