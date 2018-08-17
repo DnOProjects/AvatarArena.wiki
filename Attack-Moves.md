@@ -5,7 +5,7 @@ Gust
 ## Water
 Spurt
 ## Earth
-Boulder
+Boulder  
 Spike
 ## Fire
 Blast  
