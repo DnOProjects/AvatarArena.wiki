@@ -5,7 +5,9 @@
 [Air](https://github.com/DnOProjects/AvatarArena/wiki/Air)    
 [Water](https://github.com/DnOProjects/AvatarArena/wiki/Water)   
 [Earth](https://github.com/DnOProjects/AvatarArena/wiki/Earth)    
-[Fire](https://github.com/DnOProjects/AvatarArena/wiki/Fire)  
+[Fire](https://github.com/DnOProjects/AvatarArena/wiki/Fire)
+
+[Normal](https://github.com/DnOProjects/AvatarArena/wiki/Normal)  
 
 ## Move Types
 
