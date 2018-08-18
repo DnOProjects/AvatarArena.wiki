@@ -2,6 +2,7 @@
 # Fire Moves
 ## Utility
 Redirect  
+Fire Jet  
 ## Attack
 Blast  
 Sear    
