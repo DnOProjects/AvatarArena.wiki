@@ -2,7 +2,7 @@
 # Air Moves
 ## Utility
 Blow  
-Shift 
+Shift  
 Fly   
 ## Attack
 Gust  
