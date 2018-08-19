@@ -5,6 +5,7 @@ Blow
 Shift  
 Fly   
 ## Attack
-Gust  
+Gust   
+Air Flurry  
 ## Power
 Gale  
