@@ -2,7 +2,8 @@
 # EarthMoves
 ## Utility
 Wall  
-Earth Wave  
+Earth Wave   
+Terraform   
 ## Attack
 Boulder  
 Spike    
