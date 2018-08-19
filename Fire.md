@@ -9,3 +9,4 @@ Sear
 ## Power
 Lightning  
 Combustion  
+Fire Trail  
