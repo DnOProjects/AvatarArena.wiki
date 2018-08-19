@@ -9,7 +9,8 @@ Heal
 Aurora Borealis  
 ## Earth
 Wall  
-Earth Wave  
+Earth Wave   
+Terraform  
 ## Fire
 Redirect  
 ## Other  
