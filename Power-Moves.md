@@ -10,6 +10,7 @@ Shockwave
 Smelt  
 ## Fire
 Lightning  
-Combustion  
+Combustion   
+Fire Trail   
 ## Other
 Sword Flurry  
