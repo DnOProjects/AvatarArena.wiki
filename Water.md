@@ -6,6 +6,7 @@ Aurora Borealis
 Heal  
 ## Attack
 Spurt  
+Spout  
 ## Power
 Flood  
 Seed  
