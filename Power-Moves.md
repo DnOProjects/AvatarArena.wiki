@@ -2,6 +2,7 @@
 They have a high chi cost and usually have a large effect on the game
 ## Air
 Gale  
+Tornado  
 ## Water
 Flood  
 Seed  
