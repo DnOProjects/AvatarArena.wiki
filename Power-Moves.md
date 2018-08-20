@@ -6,6 +6,7 @@ Tornado
 ## Water
 Flood  
 Seed  
+Cystalise  
 ## Earth
 Shockwave  
 Smelt  
