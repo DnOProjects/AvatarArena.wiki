@@ -9,3 +9,4 @@ Gust
 Air Flurry  
 ## Power
 Gale  
+Tornado  
