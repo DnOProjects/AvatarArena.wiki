@@ -13,6 +13,7 @@ Earth Wave
 Terraform  
 ## Fire
 Redirect  
+Fire Jet  
 ## Other  
 Shield  
 Sword Block  
