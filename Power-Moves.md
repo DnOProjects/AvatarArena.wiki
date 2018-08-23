@@ -16,5 +16,6 @@ Machine Gun
 Lightning  
 Combustion   
 Flame Trail   
-## Other
+## Normal
+Blink  
 Sword Flurry  
