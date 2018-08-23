@@ -11,3 +11,4 @@ Bullet
 ## Power
 Shockwave  
 Melt  
+Machine Gun   
