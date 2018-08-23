@@ -1,6 +1,6 @@
 ### Welcome to the **Avatar Arena** wiki!    
 
-###Some Statistics:
+### Some Statistics:
 1. Num. characters - 6  
 2. Num. moves - 42  
 3. Num. Aang move combinations - 2,197  
