@@ -7,4 +7,5 @@ Sword Block (warrior)
 Arrow  
 [Boomerang (warrior)](https://github.com/DnOProjects/AvatarArena/wiki/Boomerang)    
 ## Power  
+Blink  
 Sword Flurry (warrior)  
