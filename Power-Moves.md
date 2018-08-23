@@ -6,13 +6,13 @@ Tornado
 ## Water
 Flood  
 Seed  
-Cystalise  
+Crystalise  
 ## Earth
 Shockwave  
-Smelt  
+Melt  
 ## Fire
 Lightning  
 Combustion   
-Fire Trail   
+Flame Trail   
 ## Other
 Sword Flurry  
