@@ -1,11 +1,11 @@
 ### Welcome to the **Avatar Arena** wiki!    
 
 ### Some Statistics:
-1. Num. characters - 6  
-2. Num. moves - 42  
-3. Num. Aang move combinations - 2,197  
-4. Num. move & character combinations - 2,461
-5. Num. possible game setups (players & events & selection) - 151,413,025
+- Num. characters - 6  
+- Num. moves - 42  
+- Num. Aang move combinations - 2,197  
+- Num. move & character combinations - 2,461
+- Num. possible game setups (players & events & selection) - 151,413,025
 
 ## Elements
 
