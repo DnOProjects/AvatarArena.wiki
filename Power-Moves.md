@@ -11,6 +11,7 @@ Crystalise
 ## Earth
 Shockwave  
 Melt  
+Machine Gun  
 ## Fire
 Lightning  
 Combustion   
