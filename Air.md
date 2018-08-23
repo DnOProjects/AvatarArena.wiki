@@ -2,11 +2,13 @@
 # Air Moves
 ## Utility
 Blow  
-Shift  
 Fly   
+Shift  
 ## Attack
 Gust   
+Air Ball  
 Air Flurry  
 ## Power
+Hurricane  
 Gale  
 Tornado  
