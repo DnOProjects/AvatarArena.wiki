@@ -2,9 +2,9 @@
 # Normal Moves
 ## Utility
 Shield  
-Sword Block-warrior  
+Sword Block (warrior)  
 ## Attack
 Arrow  
-[Boomerang-warrior](https://github.com/DnOProjects/AvatarArena/wiki/Boomerang)    
+[Boomerang (warrior)](https://github.com/DnOProjects/AvatarArena/wiki/Boomerang)    
 ## Power  
-Sword Flurry-warrior  
+Sword Flurry (warrior)  
