@@ -7,6 +7,7 @@ Heal
 ## Attack
 Spurt  
 Spout  
+Ice Shard  
 ## Power
 Flood  
 Seed   
