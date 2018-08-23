@@ -1,6 +1,7 @@
 **Power moves are the most powerful in your move-set**
 They have a high chi cost and usually have a large effect on the game
 ## Air
+Hurricane  
 Gale  
 Tornado  
 ## Water
