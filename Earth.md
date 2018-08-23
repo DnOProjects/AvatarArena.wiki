@@ -1,12 +1,13 @@
 **Earth is the elemental opposite to air**
 # EarthMoves
 ## Utility
-Wall  
 Earth Wave   
+Seismic Sense   
 Terraform   
 ## Attack
 Boulder  
 Spike    
+Bullet  
 ## Power
 Shockwave  
-Smelt  
+Melt  
